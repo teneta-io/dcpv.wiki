@@ -26,6 +26,7 @@ Epoch - a fixed amount of blocks, calculated: (2^**V**)*(2^**E**), where “**E*
 
 ### Epoch duration
 An example:
+
 **V** = 10,
 
 **E** = 4,

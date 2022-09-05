@@ -1,5 +1,5 @@
 # Decentralized Cloud Provider Validator
-Decentralized Cloud Provider Validator (DCPV) - is the third role on the Teneta network and is an essential component, that implements a trustless interaction mechanism between Decentralized Cloud Consumer (DCC) and Decentralized Cloud Provider (DCP). DCPV acts as a Quality of Service (QoS) checker.
+Decentralized Cloud Provider Validator (DCPV) - is the third role on the Teneta network and is an essential component, that implements a trustless interaction mechanism between [Decentralized Cloud Consumer (DCC)](https://github.com/teneta-io/dcc/wiki) and [Decentralized Cloud Provider (DCP)](https://github.com/teneta-io/dcp/wiki). DCPV acts as a Quality of Service (QoS) checker.
 
 ## Mission - prove the appropriateness
 Teneta is a decentralized marketplace for computing resources. Decentralized Cloud Consumer creates an offer to rent computing power to run Virtual Machines, and Decentralized Cloud Provider satisfies this offer. To avoid faking the computer parameters by Provider, provided computer resources should be periodically checked and proved. Proving the appropriateness of computing resources is the main mission of DCPV.

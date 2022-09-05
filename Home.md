@@ -10,7 +10,7 @@ To create a trustworthy and trustless mechanism of interaction between DCPs and 
 ## Role - blockchain writer
 DCPVs are a verifier and an accountant in one role. Only the DCPV role is permitted to write blocks to the blockchain. The blocks contain information about the transaction. Transaction in its turn keeps the reason for itself: performance check event or just signed transfer transaction.
 
-## Motivation - emission
+## Motivation - emission award
 DCPVs are motivated by an award to make a job right (there is only one place of the coins emission) and demotivated with penalties to make the job dishonestly.
 
 # DCPV Election Mechanism
@@ -35,7 +35,10 @@ DCPV group for the next epoch are the most interconnected candidates - the candi
 ### The possible imperfection of the mechanism:
 Election logic does not take into consideration the number of connections between DCPV candidates and DCPs, which do not want to turn on the trigger “wanna be DCPV”. But there is no simple way to be sure, how many connections to DCP has each DCPV candidate. The algorithm can prove only a crossover connection, which can be checked by a connection map of all DCPV candidates.
 
+See an example on the scheme below
+
 ![DCPV Election mechanism](https://github.com/teneta-io/dcpv/raw/main/DCPV_election.png)
+
 
 # Validation process
 The validation process provides Quality of Service provided by [DCP](https://github.com/teneta-io/dcp/wiki/Home/_edit#decentralized-cloud-providers-dcp) for [DCC](https://github.com/teneta-io/dcc/wiki#decentralized-cloud-consumer).

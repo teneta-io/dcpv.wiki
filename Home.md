@@ -21,10 +21,17 @@ DCPV Election Mechanism defines who will be the Validator during the next epoch.
 DCPV candidates - DCPs, who turned on the trigger “wanna be DCPV” and fill the requirements (synced full node). The process of DCPV election should be based on the connectivity of DCP candidates. Every last? (TODO) block of the epoch should contain information about the election: a sorted array of DCPV public keys.
 Block period (**T**) - the time interval between blocks, measured in seconds, should be determined before the network started.
 
+### Epoch definition
 Epoch - a fixed amount of blocks, calculated: (2^**V**)*(2^**E**), where “**E**” - is the power of 2, for definition, how big is the coefficient of possibility to write a block for each DCPV.
 
-### An example:
-**V** = 10, **E** = 4, **T** = 5 second
+### Epoch duration
+An example:
+**V** = 10,
+
+**E** = 4,
+
+**T** = 5 second
+
 ((2^10) * (2^4) * 5) / 3600 ~ 22.7 (hours), - the epoch period time interval.
 
 Before the last block of the epoch, all DCPs who wanna be DCPV (DCPV candidates) should post to the broadcasting bus info about their connections with neighbors - signed by the owner connection maps (one to many). A number of the connections posted by DCPV candidate is the rank of the candidate that should be proven.

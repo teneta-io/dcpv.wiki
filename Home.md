@@ -59,13 +59,27 @@ Each turn of creating a block (see [DCPV consensus](https://github.com/teneta-io
 Receiving a Benchmark result **satisfies** the defined Requirements in the task:
 
 ```
-if (the transaction with a reason_of_transaction = hash_of_task exist in the last N blocks) {calculate (Current time - (time from the last transaction that contains reason_of_transaction = hash_of_task)), and create appropriate amount transaction DCC wallet -> DCP wallet}
-else {calculate (Current time - Timestamp when the task was moved to Running state) and create appropriate amount transaction DCC wallet -> DCP wallet}
+if (the transaction with a reason_of_transaction = hash_of_task exist in the last N blocks):
+  {
+    calculate (Current time - (time from the last transaction that contains reason_of_transaction = hash_of_task)),
+    create appropriate amount transaction DCC wallet -> DCP wallet
+  }
+else: {
+    calculate (Current time - Timestamp when the task was moved to Running state),
+    create appropriate amount transaction DCC wallet -> DCP wallet
+  }
 ```
 ## Penalty case:
 Receiving a Benchmark result **does not satisfy** the defined Requirements in the task:
 
 ```
-if (the transaction with a reason_of_transaction = hash_of_task exist in the last N blocks) {calculate (Current time - (time from the last transaction that contains reason_of_transaction = hash_of_task)), and create appropriate amount transaction DCP wallet -> DCC wallet}
-else {calculate (Current time - Timestamp when the task was moved to Running state) and create appropriate amount transaction DCP wallet -> DCC wallet}
+if (the transaction with a reason_of_transaction = hash_of_task exist in the last N blocks):
+  {
+    calculate (Current time - (time from the last transaction that contains reason_of_transaction = hash_of_task)),
+    create appropriate amount transaction DCP wallet -> DCC wallet
+  }
+else: {
+    calculate (Current time - Timestamp when the task was moved to Running state),
+    create appropriate amount transaction DCP wallet -> DCC wallet
+  }
 ```

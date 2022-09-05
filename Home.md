@@ -35,7 +35,7 @@ DCPV group for the next epoch are the most interconnected candidates - the candi
 ### The possible imperfection of the mechanism:
 Election logic does not take into consideration the number of connections between DCPV candidates and DCPs, which do not want to turn on the trigger “wanna be DCPV”. But there is no simple way to be sure, how many connections to DCP has each DCPV candidate. The algorithm can prove only a crossover connection, which can be checked by a connection map of all DCPV candidates.
 
-See an example on the scheme below
+See an example on the scheme below:
 
 ![DCPV Election mechanism](https://github.com/teneta-io/dcpv/raw/main/DCPV_election.png)
 

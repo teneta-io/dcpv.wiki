@@ -17,7 +17,8 @@ DCPVs are motivated by an award to make a job right (there is only one place of 
 DCPV Election Mechanism defines who will be the Validator during the next epoch.
 2^**V** DCPVs should exist in every epoch, where “**V**” - is the power of 2. For example **V**=10, so: 2^10=1024 DCPVs. The number “**V**” should be determined before the network started and can be changed in the future during the TENETA improvement proposal. This number should be enough to avoid attacks, but not too big, for making it possible to find the right amount of DCPV candidates.
 
-### DCPV candidates - DCPs, who turned on the trigger “wanna be DCPV” and fill the requirements (synced full node). The process of DCPV election should be based on the connectivity of DCP candidates. Every last? (TODO) block of the epoch should contain information about the election: a sorted array of DCPV public keys.
+### DCPV candidates
+DCPV candidates - DCPs, who turned on the trigger “wanna be DCPV” and fill the requirements (synced full node). The process of DCPV election should be based on the connectivity of DCP candidates. Every last? (TODO) block of the epoch should contain information about the election: a sorted array of DCPV public keys.
 Block period (**T**) - the time interval between blocks, measured in seconds, should be determined before the network started.
 
 Epoch - a fixed amount of blocks, calculated: (2^**V**)*(2^**E**), where “**E**” - is the power of 2, for definition, how big is the coefficient of possibility to write a block for each DCPV.

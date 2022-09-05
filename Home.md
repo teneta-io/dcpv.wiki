@@ -53,3 +53,20 @@ Every block has a hash. The last “**V**” (see [DCPV election](https://github
 
 # Validation process
 The validation process provides Quality of Service provided by [DCP](https://github.com/teneta-io/dcp/wiki/Home/_edit#decentralized-cloud-providers-dcp) for [DCC](https://github.com/teneta-io/dcc/wiki#decentralized-cloud-consumer).
+Each turn of creating a block (see [DCPV consensus](https://github.com/teneta-io/dcpv/wiki#dcpv-consensus)), DCPV outreach as many Running Tasks (from [Task broadcasting bus](https://github.com/teneta-io/dcp/wiki#task-broadcasting-bus)), as can, select health check endpoints (to [Healthchecker service](https://github.com/teneta-io/healthchecker/wiki)) from the task description and send requests to them. Receiving request, DCPV compares the requirements, defined in the task and benchmark result:
+
+## Success case:
+Receiving a Benchmark result satisfies the defined Requirements in the task:
+
+->
+```
+if (the transaction with a reason_of_transaction = hash_of_task exist in the last N blocks) {calculate (Current time - (time from the last transaction that contains reason_of_transaction = hash_of_task)), and create appropriate amount transaction DCC wallet -> DCP wallet}
+else {calculate (Current time - Timestamp when the task was moved to Running state) and create appropriate amount transaction DCC wallet -> DCP wallet}
+```
+## Penalty case:
+Receiving a Benchmark result does not satisfy the defined Requirements in the task:
+
+```
+if (the transaction with a reason_of_transaction = hash_of_task exist in the last N blocks) {calculate (Current time - (time from the last transaction that contains reason_of_transaction = hash_of_task)), and create appropriate amount transaction DCP wallet -> DCC wallet}
+else {calculate (Current time - Timestamp when the task was moved to Running state) and create appropriate amount transaction DCP wallet -> DCC wallet}
+```

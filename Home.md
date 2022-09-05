@@ -34,6 +34,7 @@ Each connection map should be checked: If Alice writes that she has a connection
 DCPV group for the next epoch are the most interconnected candidates - the candidates with the highest ranks. DCPV - the group with the highest number of connections.
 ### The possible imperfection of the mechanism:
 Election logic does not take into consideration the number of connections between DCPV candidates and DCPs, which do not want to turn on the trigger “wanna be DCPV”. But there is no simple way to be sure, how many connections to DCP has each DCPV candidate. The algorithm can prove only a crossover connection, which can be checked by a connection map of all DCPV candidates.
+
 ![DCPV Election mechanism](https://github.com/teneta-io/dcpv/raw/main/DCPV_election.png)
 
 # Validation process

@@ -39,6 +39,9 @@ See an example on the scheme below:
 
 ![DCPV Election mechanism](https://github.com/teneta-io/dcpv/raw/main/DCPV_election.png)
 
+# DCPV consensus
+Every block has a hash. The last “**V**” (see DCPV election) binary digits should be converted to a single integer number - this is the index in the array of DCPV public keys (see DCPV election). It provides equal opportunities for all DCPV to write a block and nature randomizes the order of DCPV who will write the next block.
+
 
 # Validation process
 The validation process provides Quality of Service provided by [DCP](https://github.com/teneta-io/dcp/wiki/Home/_edit#decentralized-cloud-providers-dcp) for [DCC](https://github.com/teneta-io/dcc/wiki#decentralized-cloud-consumer).

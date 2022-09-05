@@ -33,7 +33,7 @@ An example:
 
 **T** = 5 second
 
-((2^10) * (2^4) * 5) / 3600 ~ 22.7 (hours), - the epoch period time interval.
+**Duration** = ((2^10) * (2^4) * 5) / 3600 ~ 22.7 (hours), - the epoch period time interval.
 
 Before the last block of the epoch, all DCPs who wanna be DCPV (DCPV candidates) should post to the broadcasting bus info about their connections with neighbors - signed by the owner connection maps (one to many). A number of the connections posted by DCPV candidate is the rank of the candidate that should be proven.
 

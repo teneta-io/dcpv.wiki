@@ -8,7 +8,7 @@ Teneta is a decentralized marketplace for computing resources. Decentralized Clo
 To create a trustworthy and trustless mechanism of interaction between DCPs and DCCs. DCPV is a kind of decentralized Service-Level Agreement (SLA). The agreement is realized by the protocol and implemented with a transparency mechanism - blockchain.
 
 ## Role - blockchain writer
-DCPVs are a verifier and an accountant in one role. Only the DCPV role is permitted to write blocks to the blockchain. The blocks contain information about the transaction. Transaction in its turn keeps the reason for itself: performance check event or just signed transfer transaction.
+DCPVs are a verifier and an accountant in one role. Only the DCPV role is permitted to write blocks to the blockchain. The blocks contain information about the transactions. Transactions in its turn keep the reason for themselves: performance check events or just signed transfer transactions.
 
 ## Motivation - emission award
 DCPVs are motivated by an award to make a job right (there is only one place of the coins emission) and demotivated with penalties to make the job dishonestly.

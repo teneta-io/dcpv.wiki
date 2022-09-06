@@ -104,7 +104,7 @@ If a transaction is performed because DCP provide service to DCC, the reason of 
 
 TODO
 ```
-Hash of checking event : {
+Decentralized Cloud Provider Validator sign of checking event : {
   Decentralized Cloud Provider public key,
   Hash of Running Task,
   Health Check Endpoint - Public Key, generated inside the VM,
@@ -112,8 +112,18 @@ Hash of checking event : {
   RAM score,
   Storage score,
   Network score,
-  GPU score,
-  Decentralized Cloud Provider Validator sign
+  GPU score
 }
 ```
 
+If a transaction is performed because a wallet owner wants to transfer the assets to another wallet, then the Reason is the raw transaction, signed by the wallet owner.
+
+TODO
+```
+Source Wallet sign of raw transaction : {
+  Source wallet,
+  Destination wallet,
+  Asset id,
+  Asset Amount
+}
+```
